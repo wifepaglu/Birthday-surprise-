@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f6"><title>A little world for you ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="petals" id="petals"></div>
+<nav><span>♡ MADE JUST FOR YOU ♡</span><button id="soundToggle" class="sound">♫ Sound: off</button></nav>
+
+<header class="hero" id="top">
+  <div class="sparkle">✧ ˚ · .</div>
+  <p class="tag">TODAY IS ALL ABOUT YOU</p>
+  <h1>Happy Birthday,<br><em id="herName">Beautiful</em> ♡</h1>
+  <p class="sub">I made a tiny universe of surprises just for you.<br>Explore every corner — there's more than one secret.</p>
+  <button class="btn main" id="begin">Open my little surprise <span>♡</span></button>
+  <div class="scroll-hint">SCROLL TO EXPLORE ↓</div>
+</header>
+
+<section class="intro section" id="intro">
+  <div class="sticker">🎀</div><p class="tag">BEFORE ANYTHING ELSE</p>
+  <h2>Today, you are the main character.</h2>
+  <p class="bodycopy">No big speech needed. Just a little page filled with your pictures, tiny surprises, and words I wanted you to have.</p>
+  <div class="question-card">
+    <p class="tag">A VERY IMPORTANT QUESTION</p>
+    <h3>Are you ready for your surprises?</h3>
+    <p id="quizReply" class="reply">Choose wisely… 👀</p>
+    <div class="actions"><button class="btn main" id="yes">YES, OPEN EVERYTHING! 💗</button><button class="btn light" id="no">Maybe later 🙈</button></div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <p class="tag">THE STAR OF THIS WEBSITE</p><h2>A gallery of <em>you</em>.</h2>
+  <p class="bodycopy">Only your pictures belong here. Add as many as you like.</p>
+  <div class="photo-grid" id="photoGrid">
+    <figure><img src="photos/her1.jpg" alt="Her photo"><figcaption>Pretty little moment ♡</figcaption></figure>
+    <figure><img src="photos/her2.jpg" alt="Her photo"><figcaption>A face worth celebrating ✨</figcaption></figure>
+    <figure><img src="photos/her3.jpg" alt="Her photo"><figcaption>One for the memory book 🌷</figcaption></figure>
+    <figure><img src="photos/her4.jpg" alt="Her photo"><figcaption>Simply her 💗</figcaption></figure>
+    <figure><img src="photos/her5.jpg" alt="Her photo"><figcaption>A favourite frame 🎀</figcaption></figure>
+    <figure><img src="photos/her6.jpg" alt="Her photo"><figcaption>Another little favourite ♡</figcaption></figure>
+  </div>
+  <p class="tiny">Tip: replace the sample image filenames with your own photos.</p>
+</section>
+
+<section class="section" id="notes">
+  <p class="tag">LITTLE ENVELOPES FOR YOU</p><h2>Open one when you need it.</h2>
+  <p class="bodycopy">Each envelope has a tiny note waiting inside.</p>
+  <div class="envelopes">
+    <button class="envelope" data-title="When you miss me" data-text="Distance can make days feel long, but I hope this little note makes you feel remembered. Sending you the warmest birthday wishes. 💌"><span>💌</span><b>Open when you miss me</b><small>tap to open</small></button>
+    <button class="envelope" data-title="When you feel low" data-text="You don't have to be cheerful every second. Take things one moment at a time. I hope tomorrow feels lighter, and I hope you always make room for your own happiness. 🌷"><span>🌷</span><b>Open on a hard day</b><small>tap to open</small></button>
+    <button class="envelope" data-title="When you need a smile" data-text="Breaking news: birthday girl is officially allowed extra cake, extra rest, and absolutely no unnecessary stress today. ☀️"><span>☀️</span><b>Open for a smile</b><small>tap to open</small></button>
+    <button class="envelope" data-title="A random reminder" data-text="You are more than one photo, one day, or one person's opinion. Keep growing, keep dreaming, and keep being yourself. ♡"><span>🦋</span><b>Open just because</b><small>tap to open</small></button>
+  </div>
+</section>
+
+<section class="section game-section" id="game">
+  <p class="tag">A TINY BIRTHDAY GAME</p><h2>Pick your mystery gift.</h2><p class="bodycopy">You can open all three. Obviously. ♡</p>
+  <div class="gift-row">
+    <button class="gift" data-title="Gift no. 1" data-text="🎁 A wish for a year full of unexpected happiness, peaceful days, and dreams slowly coming true."><span>🎁</span><b>?</b></button>
+    <button class="gift" data-title="Gift no. 2" data-text="🌟 A pocketful of courage for every new thing you want to try. May you surprise yourself with how far you can go."><span>🎀</span><b>?</b></button>
+    <button class="gift" data-title="Gift no. 3" data-text="💗 One extra reminder: your birthday deserves to feel special, and so do you."><span>💝</span><b>?</b></button>
+  </div>
+</section>
+
+<section class="section" id="compliments">
+  <p class="tag">PRESS FOR A RANDOM LITTLE NOTE</p><h2>A compliment machine ✨</h2>
+  <div class="compliment-box"><div id="compliment">Tap the button. Let's see what the universe says.</div><button class="btn main" id="complimentBtn">Tell me something nice ♡</button></div>
+</section>
+
+<section class="section" id="wish">
+  <p class="tag">MAKE A WISH</p><h2>One candle, one wish.</h2>
+  <div class="cake-card"><div class="cake" id="cake">🎂</div><p id="cakeText">Tap the cake to blow out the candle!</p><button class="btn main" id="blow">Blow the candle ✨</button></div>
+</section>
+
+<section class="final section" id="final">
+  <div class="final-icon">💗</div><p class="tag">THE LAST LITTLE SURPRISE</p>
+  <h2>Keep this day close.</h2>
+  <p id="finalText">Happy birthday! May this new chapter bring you kind people, brave beginnings, peaceful nights, and a thousand little reasons to smile. I hope you feel celebrated today and every day. ♡</p>
+  <button class="btn main" id="celebrate">One more celebration! 🎉</button>
+  <p class="signoff">Made with care, just for you. <span>♡</span></p>
+</section>
+
+<footer>END OF SURPRISES… FOR NOW ♡</footer>
+
+<div class="modal" id="modal"><div class="modal-card"><button class="x" id="close">×</button><div class="modal-emoji" id="modalEmoji">💌</div><h3 id="modalTitle">A note for you</h3><p id="modalText"></p><button class="btn main" id="okay">Keep it in my heart ♡</button></div></div>
+<audio id="bgMusic" loop><source src="music/song.mp3" type="audio/mpeg"></audio>
+<script src="script.js"></script>
+</body></html>
